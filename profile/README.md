@@ -2,8 +2,6 @@
 
 Governed data integration, metrics and dashboards.
 
-Vantage connects sources through an integration engine and exposes governed products through a shared API. Administration and reporting apps consume that API.
+Vantage connects an organisation's sources, keeps what it collects under clear rules about who may see what, and publishes metrics and dashboards from it. Operators keep their own deployment configuration and data.
 
-Early development. Product repositories are private while the first release is prepared. Capabilities described here are product direction; licensing is pending.
-
-Components: API, integration engine, administration app, reporting app, reusable AWS modules and self-hosted packaging. Operators retain their own deployment configuration and data.
+In development. Vantage is a commercial product and its repositories are private.
